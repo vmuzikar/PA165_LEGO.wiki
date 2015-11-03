@@ -1,2 +1,2 @@
-Copyright © 2015 vmuzikar & michalvales
-Created as a semestral project @ MUNI.cz | Not every right reserved.
+Copyright © 2015 _vmuzikar_ & _michalvales_  
+Created as a semestral project @ _MUNI.cz_. Not every right reserved.
